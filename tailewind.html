@@ -1,0 +1,148 @@
+<!-- What is Tailwind CSS -> Rapidly build modern websites without ever leaving your HTML   -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind css</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- tailwind css include by CDN -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="text-3xl font-bold bg-green-500 w-1/2">Sekiro : Shadow die Twice</h1>
+    <div class="w-1/4 mt-8 text-red-500 border-2 border-blue-500 p-5 ">Wolverine X-men </div>
+    <p class="text-blue-500 underline text-center">This is a paragraph with blue text.</p>
+    <p class="font-sans font-bold">This is a paragraph with sans-serif font and bold text.</p>
+    <br>
+    <div class="h-[50px] w-40 border-2 m-8 p-9 text-rose-500 border-gray-500 rounded-2xl">Uncharted</div>
+
+    <hr>
+    <div class="flex">
+    <div class="bg-yellow-300 w-1/3 p-4 mt-6 text-center text-lg font-medium">God of War</div>
+    <div class="bg-yellow-300 ml-5 w-1/3 p-4 mt-6 text-center text-lg font-medium">zeus your son is returned and bring the destruction of olympus</div>
+    <div class="game_box ml-5">zeus your son is returned and bring the destruction of olympus</div>
+
+
+    </div>
+
+    <hr>
+    <!-- ✅ Responsive Example -->
+    <div class="bg-blue-300 p-4 text-center mt-[15px]
+                    sm:bg-green-300 
+                    md:bg-yellow-300 
+                    lg:bg-red-300">
+                    this is the sparta
+    </div>
+
+
+    
+    <!-- ✅ Hover + Transition Example -->
+    <div class="mt-6 w-48 p-4 text-center bg-purple-400 text-white 
+                    hover:bg-purple-700 
+                    transition duration-300">
+                    Hover Me
+    </div>
+
+    
+    <!-- ✅ Focus Example -->
+    <input type="text" placeholder="Click & type here" class="mt-6 border-2 border-gray-400 p-2 rounded 
+                   focus:outline-none 
+                   focus:ring-2 focus:ring-blue-500">
+    
+    <!-- ✅ Dark Mode Example -->
+    <div class="mt-6 p-4 bg-gray-200 text-black 
+                    dark:bg-gray-700 dark:text-white">
+        Dark mode box (toggle system dark mode)
+    </div>
+
+
+
+
+
+
+
+</body>
+</html>
+
+<!-- typography + background + width
+
+     text-3xl → font size
+     font-bold → font weight
+     bg-green-500 → background color
+     w-1/2 → 50% width
+    -->
+
+<!-- 50 → very light
+100
+200
+300
+400
+500 → DEFAULT / normal color
+600
+700
+800
+900 → very dark
+950 → extra dark -->
+
+
+<!-- BORDER + MARGIN + PADDING -->
+<!-- border-2 → border width
+         border-blue-500 → border color
+         mt-8 → margin-top
+         p-5 → padding
+    -->
+
+
+<!-- 4 unit = 1 rem = 16 px -->
+
+
+<!-- Text utilities -->
+
+
+<!-- text-blue-500 → text color
+         underline → text decoration
+         text-center → alignment
+         font-sans → font family
+         font-bold → bold text
+-->
+
+<!-- font-bold-5xl invalid 
+  text-5xl font-bold valid -->
+
+<!-- enable flex box layout  -->
+
+
+<!-- 📱 Responsive Utilities
+    sm: → ≥ 640px
+    md: → ≥ 768px
+    lg: → ≥ 1024px
+    xl: → ≥ 1280px -->
+
+<!-- Example:
+sm:bg-green-300 → green bg on small screens and up
+md:bg-yellow-300 → yellow bg on medium screens
+lg:bg-red-300 → red bg on large screens -->
+
+
+
+<!-- 🎥 Transition Utilities
+transition → enable transition
+duration-300 → animation lasts 300ms -->
+
+
+
+<!-- 🎯 Focus Utilities (for inputs)
+focus:outline-none → remove default outline
+focus:ring-2 → add ring on focus
+focus:ring-blue-500 → blue focus ring -->
+
+<!-- 
+🌙 Dark Mode Utilities
+dark:bg-gray-700 → bg in dark mode
+dark:text-white → text in dark mode -->
+
+<!-- use @apply directive to inline existing utility classes into your own custom css -->
